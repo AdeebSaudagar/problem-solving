@@ -1,0 +1,24 @@
+# Compiled binaries & build artifacts (C / C++)
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dSYM/
+a.out
+
+# Python (future)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Java (future)
+*.class
+*.jar
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
