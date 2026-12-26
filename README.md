@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **32**
+- **Total Problems Solved:** **33**
 - **Language Breakdown:**
-  - **C** *(current)* — 32 solved (`11` Basics & Conditions, `21` Loops)
+  - **C** *(current)* — 33 solved (`11` Basics & Conditions, `22` Loops)
   - **Python** *(planned)*
   - **Java** *(planned)*
 
@@ -22,7 +22,7 @@ problem-solving/
 │   └── solution_template.c    # Starter header template for C solutions
 └── c/
     ├── basics/                # I/O, operators, conditionals, switch (11)
-    ├── loops/                 # for & while loops, number problems (21)
+    ├── loops/                 # for & while loops, number problems (22)
     ├── functions/             # Functions & recursion
     ├── arrays/                # 1D/2D arrays, searching, sorting
     ├── strings/               # Character arrays & string problems
@@ -66,6 +66,7 @@ problem-solving/
 | 30 | 2026-12-25 | Count Even Digits | C | Loops (`while` + `if` + count) | Easy | `O(log n)` | `O(1)` | [19_count_even_digits.c](c/loops/19_count_even_digits.c) |
 | 31 | 2026-12-26 | Largest Digit in a Number | C | Loops (`while`, max tracking) | Easy | `O(log n)` | `O(1)` | [20_largest_digit.c](c/loops/20_largest_digit.c) |
 | 32 | 2026-12-26 | Armstrong Number Checker (3-digit) | C | Loops (`while`, sum of cubes) | Easy | `O(log n)` | `O(1)` | [21_armstrong_number.c](c/loops/21_armstrong_number.c) |
+| 33 | 2026-12-26 | Count Occurrences of a Digit | C | Loops (`while` + `if` + count) | Easy | `O(log n)` | `O(1)` | [22_count_digit_occurrences.c](c/loops/22_count_digit_occurrences.c) |
 
 ## Quick Workflow (VS Code)
 
