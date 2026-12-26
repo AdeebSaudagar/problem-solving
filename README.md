@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **30**
+- **Total Problems Solved:** **31**
 - **Language Breakdown:**
-  - **C** *(current)* — 30 solved (`11` Basics & Conditions, `19` Loops)
+  - **C** *(current)* — 31 solved (`11` Basics & Conditions, `20` Loops)
   - **Python** *(planned)*
   - **Java** *(planned)*
 
@@ -22,7 +22,7 @@ problem-solving/
 │   └── solution_template.c    # Starter header template for C solutions
 └── c/
     ├── basics/                # I/O, operators, conditionals, switch (11)
-    ├── loops/                 # for & while loops, number problems (19)
+    ├── loops/                 # for & while loops, number problems (20)
     ├── functions/             # Functions & recursion
     ├── arrays/                # 1D/2D arrays, searching, sorting
     ├── strings/               # Character arrays & string problems
@@ -64,6 +64,7 @@ problem-solving/
 | 28 | 2026-12-25 | Palindrome Number Checker | C | Loops (`while`, reverse) | Easy | `O(log n)` | `O(1)` | [17_palindrome_number.c](c/loops/17_palindrome_number.c) |
 | 29 | 2026-12-25 | Product of Digits | C | Loops (`while`, product) | Easy | `O(log n)` | `O(1)` | [18_product_of_digits.c](c/loops/18_product_of_digits.c) |
 | 30 | 2026-12-25 | Count Even Digits | C | Loops (`while` + `if` + count) | Easy | `O(log n)` | `O(1)` | [19_count_even_digits.c](c/loops/19_count_even_digits.c) |
+| 31 | 2026-12-26 | Largest Digit in a Number | C | Loops (`while`, max tracking) | Easy | `O(log n)` | `O(1)` | [20_largest_digit.c](c/loops/20_largest_digit.c) |
 
 ## Quick Workflow (VS Code)
 
