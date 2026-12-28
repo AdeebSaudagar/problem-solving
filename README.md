@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **37**
+- **Total Problems Solved:** **38**
 - **Language Breakdown:**
-  - **C** *(current)* — 37 solved (`11` Basics & Conditions, `26` Loops)
+  - **C** *(current)* — 38 solved (`11` Basics & Conditions, `27` Loops)
   - **Python** *(planned)*
   - **Java** *(planned)*
 
@@ -22,7 +22,7 @@ problem-solving/
 │   └── solution_template.c    # Starter header template for C solutions
 └── c/
     ├── basics/                # I/O, operators, conditionals, switch (11)
-    ├── loops/                 # for, while & do-while loops, number problems (26)
+    ├── loops/                 # for, while & do-while loops, number problems (27)
     ├── functions/             # Functions & recursion
     ├── arrays/                # 1D/2D arrays, searching, sorting
     ├── strings/               # Character arrays & string problems
@@ -71,6 +71,7 @@ problem-solving/
 | 35 | 2026-12-27 | Valid Exam Marks Prompt (`do-while`) | C | Loops (`do-while`, validation) | Easy | `O(k)` | `O(1)` | [24_valid_marks_do_while.c](c/loops/24_valid_marks_do_while.c) |
 | 36 | 2026-12-27 | Running Sum Until 0 (`do-while`) | C | Loops (`do-while`, sentinel) | Easy | `O(k)` | `O(1)` | [25_running_sum_until_zero.c](c/loops/25_running_sum_until_zero.c) |
 | 37 | 2026-12-28 | PIN Verification (`do-while`) | C | Loops (`do-while`, auth) | Easy | `O(k)` | `O(1)` | [26_pin_verification_do_while.c](c/loops/26_pin_verification_do_while.c) |
+| 38 | 2026-12-28 | 3-Option Menu (`do-while` + `switch`) | C | Loops (`do-while` + `switch`) | Easy | `O(k)` | `O(1)` | [27_menu_do_while_switch.c](c/loops/27_menu_do_while_switch.c) |
 
 ## Quick Workflow (VS Code)
 
