@@ -9,8 +9,8 @@
  *   running sum, stop when the user enters 0, and print the final total.
  *
  * Approach:
- *   Initialize sum = 0. Inside a do-while loop, read num and add it to sum
- *   (adding the sentinel 0 does not change sum). Repeat while num != 0,
+ *   Initialize sum = 0. Inside a do-while loop, read n and add it to sum
+ *   (adding the sentinel 0 does not change sum). Repeat while n != 0,
  *   then print the total once after the loop ends.
  *
  * Complexity:
@@ -21,15 +21,15 @@
 #include <stdio.h>
 
 int main(void) {
-    int num, sum = 0;
+    int n, sum = 0;
 
     do {
-        printf("Enter a number (0 to stop): ");
-        scanf("%d", &num);
-        sum = sum + num;
-    } while (num != 0);
+        printf("Enter a number:");
+        scanf("%d", &n);
+        sum = sum + n;
+    } while (n != 0);
 
-    printf("Total sum is: %d\n", sum);
+    printf("The total sum of digit is: %d", sum);
 
     return 0;
 }
