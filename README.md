@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **39**
+- **Total Problems Solved:** **40**
 - **Language Breakdown:**
-  - **C** *(current)* — 39 solved (`11` Basics & Conditions, `28` Loops)
+  - **C** *(current)* — 40 solved (`11` Basics & Conditions, `29` Loops)
   - **Python** *(planned)*
   - **Java** *(planned)*
 
@@ -22,7 +22,7 @@ problem-solving/
 │   └── solution_template.c    # Starter header template for C solutions
 └── c/
     ├── basics/                # I/O, operators, conditionals, switch (11)
-    ├── loops/                 # for, while, do-while & nested loops, patterns (28)
+    ├── loops/                 # for, while, do-while & nested loops, patterns (29)
     ├── functions/             # Functions & recursion
     ├── arrays/                # 1D/2D arrays, searching, sorting
     ├── strings/               # Character arrays & string problems
@@ -73,6 +73,7 @@ problem-solving/
 | 37 | 2026-12-28 | PIN Verification (`do-while`) | C | Loops (`do-while`, auth) | Easy | `O(k)` | `O(1)` | [26_pin_verification_do_while.c](c/loops/26_pin_verification_do_while.c) |
 | 38 | 2026-12-28 | 3-Option Menu (`do-while` + `switch`) | C | Loops (`do-while` + `switch`) | Easy | `O(k)` | `O(1)` | [27_menu_do_while_switch.c](c/loops/27_menu_do_while_switch.c) |
 | 39 | 2026-12-29 | Square Star Pattern (`n × n`) | C | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [28_square_star_pattern.c](c/loops/28_square_star_pattern.c) |
+| 40 | 2026-12-29 | Right-Angled Triangle Star Pattern | C | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [29_right_triangle_star_pattern.c](c/loops/29_right_triangle_star_pattern.c) |
 
 ## Quick Workflow (VS Code)
 
