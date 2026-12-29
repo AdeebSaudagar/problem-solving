@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **41**
+- **Total Problems Solved:** **42**
 - **Language Breakdown:**
-  - **C** *(current)* — 41 solved (`11` Basics & Conditions, `30` Loops)
+  - **C** *(current)* — 42 solved (`11` Basics & Conditions, `31` Loops)
   - **Python** *(planned)*
   - **Java** *(planned)*
 
@@ -22,7 +22,7 @@ problem-solving/
 │   └── solution_template.c    # Starter header template for C solutions
 └── c/
     ├── basics/                # I/O, operators, conditionals, switch (11)
-    ├── loops/                 # for, while, do-while & nested loops, patterns (30)
+    ├── loops/                 # for, while, do-while & nested loops, patterns (31)
     ├── functions/             # Functions & recursion
     ├── arrays/                # 1D/2D arrays, searching, sorting
     ├── strings/               # Character arrays & string problems
@@ -75,6 +75,7 @@ problem-solving/
 | 39 | 2026-12-29 | Square Star Pattern (`n × n`) | C | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [28_square_star_pattern.c](c/loops/28_square_star_pattern.c) |
 | 40 | 2026-12-29 | Right-Angled Triangle Star Pattern | C | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [29_right_triangle_star_pattern.c](c/loops/29_right_triangle_star_pattern.c) |
 | 41 | 2026-12-29 | Inverted Right-Angled Triangle Star Pattern | C | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [30_inverted_triangle_star_pattern.c](c/loops/30_inverted_triangle_star_pattern.c) |
+| 42 | 2026-12-29 | Number Triangle Pattern | C | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [31_number_triangle_pattern.c](c/loops/31_number_triangle_pattern.c) |
 
 ## Quick Workflow (VS Code)
 
