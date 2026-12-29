@@ -19,7 +19,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int n, i, power = 1;
 
     printf("Enter a number: ");

@@ -22,7 +22,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int units, bill;
 
     printf("Enter the units consumed: ");

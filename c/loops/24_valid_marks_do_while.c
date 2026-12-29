@@ -20,7 +20,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int marks = -1;
 
     do {

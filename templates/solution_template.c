@@ -17,7 +17,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     // Write your solution here
 
     return 0;

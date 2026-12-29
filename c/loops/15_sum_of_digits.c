@@ -18,7 +18,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int n, sum = 0, digit;
 
     printf("Enter the number: ");

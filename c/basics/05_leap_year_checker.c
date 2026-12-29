@@ -18,7 +18,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int year;
 
     printf("Enter the year: ");

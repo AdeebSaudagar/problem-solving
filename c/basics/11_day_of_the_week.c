@@ -19,7 +19,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int day;
 
     printf("Enter the number (1-7): ");

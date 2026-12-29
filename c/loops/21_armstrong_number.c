@@ -22,7 +22,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int n, digit, sum = 0, original;
 
     printf("Enter a 3-digit number: ");

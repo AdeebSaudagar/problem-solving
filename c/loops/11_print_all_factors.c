@@ -17,7 +17,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int n, i;
 
     printf("Enter the number: ");

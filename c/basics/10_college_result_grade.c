@@ -21,7 +21,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int sub1, sub2, sub3, total, average;
 
     printf("Enter the marks of 3 subjects: ");

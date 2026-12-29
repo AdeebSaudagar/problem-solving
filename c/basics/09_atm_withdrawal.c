@@ -22,7 +22,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int balance, amount, remaining;
 
     printf("Enter account balance: ");

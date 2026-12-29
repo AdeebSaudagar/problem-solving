@@ -20,7 +20,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int a, b, c;
 
     printf("Enter the sides of triangle: ");
