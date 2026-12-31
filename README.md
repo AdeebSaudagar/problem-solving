@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **43**
+- **Total Problems Solved:** **44**
 - **Language Breakdown:**
-  - **C** *(active)* — 43 solved (`11` Basics & Conditions, `32` Loops)
+  - **C** *(active)* — 44 solved (`11` Basics & Conditions, `32` Loops, `1` Functions)
   - **Python** *(active)* — 0 solved
   - **Java** *(planned)*
 
@@ -24,7 +24,7 @@ problem-solving/
 ├── c/
 │   ├── basics/                # I/O, operators, conditionals, switch (11)
 │   ├── loops/                 # for, while, do-while & nested loops, patterns (32)
-│   ├── functions/             # Functions & recursion
+│   ├── functions/             # Functions & recursion (1)
 │   ├── arrays/                # 1D/2D arrays, searching, sorting
 │   ├── strings/               # Character arrays & string problems
 │   ├── pointers/              # Pointers & dynamic memory
@@ -37,7 +37,7 @@ problem-solving/
     └── practice/              # Mixed practice problems & mini challenges
 ```
 
-## C Solutions (43)
+## C Solutions (44)
 
 | # | Date | Problem | Topic | Difficulty | Time | Space | Solution |
 | - | ---- | ------- | ----- | ---------- | ---- | ----- | -------- |
@@ -84,6 +84,7 @@ problem-solving/
 | 41 | 2026-12-29 | Inverted Right-Angled Triangle Star Pattern | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [30_inverted_triangle_star_pattern.c](c/loops/30_inverted_triangle_star_pattern.c) |
 | 42 | 2026-12-29 | Number Triangle Pattern | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [31_number_triangle_pattern.c](c/loops/31_number_triangle_pattern.c) |
 | 43 | 2026-12-30 | Floyd's Triangle | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [32_floyds_triangle.c](c/loops/32_floyds_triangle.c) |
+| 44 | 2026-12-31 | Sum of Two Numbers (Function) | Functions (`return`) | Easy | `O(1)` | `O(1)` | [01_add_two_numbers.c](c/functions/01_add_two_numbers.c) |
 
 ## Python Solutions (0)
 
