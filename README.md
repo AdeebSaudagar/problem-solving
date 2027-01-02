@@ -5,9 +5,9 @@ Built to track progress consistently and serve as a quick revision reference.
 
 ## Progress Summary
 
-- **Total Problems Solved:** **45**
+- **Total Problems Solved:** **46**
 - **Language Breakdown:**
-  - **C** *(active)* — 45 solved (`11` Basics & Conditions, `32` Loops, `2` Functions)
+  - **C** *(active)* — 46 solved (`11` Basics & Conditions, `32` Loops, `3` Functions)
   - **Python** *(active)* — 0 solved
   - **Java** *(planned)*
 
@@ -24,7 +24,7 @@ problem-solving/
 ├── c/
 │   ├── basics/                # I/O, operators, conditionals, switch (11)
 │   ├── loops/                 # for, while, do-while & nested loops, patterns (32)
-│   ├── functions/             # Functions & recursion (2)
+│   ├── functions/             # Functions & recursion (3)
 │   ├── arrays/                # 1D/2D arrays, searching, sorting
 │   ├── strings/               # Character arrays & string problems
 │   ├── pointers/              # Pointers & dynamic memory
@@ -37,7 +37,7 @@ problem-solving/
     └── practice/              # Mixed practice problems & mini challenges
 ```
 
-## C Solutions (45)
+## C Solutions (46)
 
 | # | Date | Problem | Topic | Difficulty | Time | Space | Solution |
 | - | ---- | ------- | ----- | ---------- | ---- | ----- | -------- |
@@ -86,6 +86,7 @@ problem-solving/
 | 43 | 2026-12-30 | Floyd's Triangle | Loops (nested `for`, pattern) | Easy | `O(n²)` | `O(1)` | [32_floyds_triangle.c](c/loops/32_floyds_triangle.c) |
 | 44 | 2026-12-31 | Sum of Two Numbers (Function) | Functions (`return`) | Easy | `O(1)` | `O(1)` | [01_add_two_numbers.c](c/functions/01_add_two_numbers.c) |
 | 45 | 2026-12-31 | Maximum of Two Numbers (Function) | Functions (`if/else`, `return`) | Easy | `O(1)` | `O(1)` | [02_find_max.c](c/functions/02_find_max.c) |
+| 46 | 2027-01-02 | Even or Odd (Function) | Functions (`%`, `return`) | Easy | `O(1)` | `O(1)` | [03_even_or_odd.c](c/functions/03_even_or_odd.c) |
 
 ## Python Solutions (0)
 
